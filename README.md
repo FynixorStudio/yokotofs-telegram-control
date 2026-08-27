@@ -93,7 +93,7 @@ Gunakan akun default berikut, lalu **segera ganti** setelah masuk:
 
 ## 🖥️ Mode Offline (Single-file HTML)
 
-Selain versi PHP, proyek ini juga tersedia sebagai **satu file `telegram-bot-panel.html`** yang berjalan **100% di sisi klien** — tanpa PHP, tanpa server, tanpa database.
+Selain versi PHP, proyek ini juga tersedia sebagai **satu file `telegram-bot-panel.html`** yang berjalan **100% di sisi klien** — tanpa PHP, tanpa server, tanpa database. Tapi berbayar🗿
 
 - **Cara pakai**: klik dua kali file-nya → langsung terbuka di browser.
 - **Login**: gunakan kredensial default yang sama, lalu tambahkan bot lewat menu **Bots**.
