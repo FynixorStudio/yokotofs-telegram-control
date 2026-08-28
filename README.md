@@ -91,7 +91,7 @@ Gunakan akun default berikut, lalu **segera ganti** setelah masuk:
 
 > 🔒 Token bot **tidak pernah ditampilkan ulang** di panel setelah disimpan (manajemen bot berbasis ID) demi keamanan.
 
-## 🖥️ Mode Offline (Single-file HTML)
+## 🖥️ Mode Offline (Single-file HTML) BERBAYAR YAK BTW GA FREE KALO HTML TUNGGAL
 
 Selain versi PHP, proyek ini juga tersedia sebagai **satu file `telegram-bot-panel.html`** yang berjalan **100% di sisi klien** — tanpa PHP, tanpa server, tanpa database. Tapi berbayar🗿
 
